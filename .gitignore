@@ -1,0 +1,17 @@
+*.iml
+.gradle
+/local.properties
+/gradle.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+
+# Local credentials and generated artifacts
+/app/debug.keystore
+/app/src/debug/res/values/google_maps_api.xml
+*.apk
+*.aab
+*.ap_
